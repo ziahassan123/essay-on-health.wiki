@@ -4,7 +4,7 @@ We all know how important good health is for human beings. A healthy mind develo
 Therefore, in order to make today's young generation health-conscious, today we are providing you essays in this article, even in essay competitions in schools/colleges, you are asked to write such essays, which you can use according to your needs. Can do it accordingly.
 Preface
 
-On health depends not only on the mental development of man, but also the physical, but also the success and progress of the person. Obviously, only a completely healthy person can achieve his life goals and enjoy his family and his surroundings.
+On [health](https://www.google.com/search?q=health&sxsrf=ALeKk038n2I3oy0A79x5dlJep7PYejY-3w:1628162857935&source=lnms&tbm=isch&sa=X&ved=2ahUKEwjg7KGm45nyAhURhP0HHWo0DU4Q_AUoAXoECAMQAw) depends not only on the mental development of man, but also the physical, but also the success and progress of the person. Obviously, only a completely healthy person can achieve his life goals and enjoy his family and his surroundings.
 
 Good health helps to make a person positive, while a sick and unwell person feels helpless and gets filled with negativity. A truly healthy person is considered to be one who is free from any kind of physical ailments and mental stress. Healthy and good thinking develop only in a healthy body. So having good health is very important for a successful and happy life.
 
